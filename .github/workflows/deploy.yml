@@ -102,6 +102,8 @@ jobs:
 
   deploy:
     needs: build
+    # explicit condition: the default success() would skip this whenever update-map was skipped
+    if: ${{ !cancelled() && needs.build.result == 'success' }}
     runs-on: ubuntu-latest
     concurrency:
       group: pages-deploy
