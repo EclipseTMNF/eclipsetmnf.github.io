@@ -5,13 +5,16 @@ import { formatTime } from "@/lib/format";
 import { stripFormatting } from "@/lib/tmtext";
 import type { Provider } from "@/lib/types";
 import { TmName } from "./TmName";
-import { MemberBadge, SourceTag, td, th } from "./ui";
+import { MemberBadge, NoWrBadge, SourceTag, td, th } from "./ui";
 
 export interface TrackRow {
   uid: string;
   name: string;
   tmxId: number;
   finishers: number;
+  authorTime: number | null;
+  /** the fastest time beats the author time, so it counts as a WR */
+  hasWr: boolean;
   memberWr: boolean;
   top: { profileId: string; name: string; isMember: boolean; rank: number; time: number; source: Provider }[];
 }
@@ -76,6 +79,7 @@ export function TracksTable({ rows }: { rows: TrackRow[] }) {
                     <TmName name={r.name} />
                   </Link>
                   {r.memberWr && <span className="ml-2 align-middle"><MemberBadge /></span>}
+                  {!r.hasWr && r.finishers > 0 && r.authorTime != null && <span className="ml-2 align-middle"><NoWrBadge authorTime={r.authorTime} /></span>}
                 </td>
                 {[0, 1, 2].map((i) => {
                   const e = r.top[i];
@@ -87,9 +91,10 @@ export function TracksTable({ rows }: { rows: TrackRow[] }) {
                             <TmName name={e.name} />
                           </Link>
                           <div className="mt-0.5 flex items-center gap-1.5">
-                            <span className={`tabular font-mono text-xs ${podiumText[e.rank] ?? "text-slate-400"}`}>{formatTime(e.time)}</span>
+                            <span className={`tabular font-mono text-xs ${(r.hasWr || e.rank > 1 ? podiumText[e.rank] : null) ?? "text-slate-400"}`}>{formatTime(e.time)}</span>
                             <SourceTag source={e.source} />
                           </div>
+
                         </div>
                       ) : (
                         <span className="text-slate-600">–</span>

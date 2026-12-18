@@ -106,6 +106,8 @@ function load() {
       name,
       number: trackNumber(name),
       authorTime: m.author_time,
+      // a #1 time only counts as a WR if it beats the author time (a tie doesn't count)
+      hasWr: entries.length > 0 && (m.author_time == null || entries[0].time < m.author_time),
       projects: projectsOfMap.get(m.uid) ?? [],
       entries,
       allRecords,
@@ -140,7 +142,7 @@ function load() {
     for (const e of t.entries) {
       const p = ensurePlayer(e.profileId);
       p.finishes++;
-      if (e.rank === 1) p.wrs++;
+      if (e.rank === 1 && t.hasWr) p.wrs++;
       if (e.rank <= 3) p.podiums++;
       p.results.push({ trackUid: t.uid, rank: e.rank, time: e.time, gap: e.time - wr, drivenOn: e.drivenOn, source: e.source });
     }
@@ -156,7 +158,7 @@ function load() {
         if (!filter(p)) continue;
         const row = rows.get(p.id) ?? { profileId: p.id, wrs: 0, podiums: 0, finishes: 0 };
         row.finishes++;
-        if (e.rank === 1) row.wrs++;
+        if (e.rank === 1 && t.hasWr) row.wrs++;
         if (e.rank <= 3) row.podiums++;
         rows.set(p.id, row);
       }
@@ -171,7 +173,7 @@ function load() {
     const ts = tracks.filter((t) => t.projects.includes(proj.slug));
     const isMember = (pid: string) => players.get(pid)?.isMember ?? false;
     const wrsBySource: Record<Provider, number> = { TMX: 0, DEDIMANIA: 0 };
-    for (const t of ts) if (t.entries[0]) wrsBySource[t.entries[0].source]++;
+    for (const t of ts) if (t.hasWr) wrsBySource[t.entries[0].source]++;
     const recent = ts
       .flatMap((t) => t.entries.map((entry) => ({ trackUid: t.uid, entry })))
       .filter((r) => r.entry.drivenOn)
@@ -192,7 +194,7 @@ function load() {
       totalTracks: ts.length,
       tracksWithRecords: ts.filter((t) => t.entries.length > 0).length,
       // a WR counts for the project total only if a MEMBER holds it
-      memberWrs: ts.filter((t) => t.entries.some((e) => e.rank === 1 && isMember(e.profileId))).length,
+      memberWrs: ts.filter((t) => t.hasWr && t.entries.some((e) => e.rank === 1 && isMember(e.profileId))).length,
       memberFinishedTracks: ts.filter((t) => t.entries.some((e) => isMember(e.profileId))).length,
       wrsBySource,
       leaderboard: leaderboardFor(ts, () => true),

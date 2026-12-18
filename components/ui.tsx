@@ -1,3 +1,4 @@
+import { formatTime } from "@/lib/format";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { Provider } from "@/lib/types";
@@ -62,6 +63,17 @@ export function SourceTag({ source }: { source: Provider }) {
 
 export function MemberBadge() {
   return <span className="rounded bg-corona/15 px-1.5 py-0.5 text-[10px] font-semibold tracking-wider text-corona">MEMBER</span>;
+}
+
+export function NoWrBadge({ authorTime }: { authorTime: number }) {
+  return (
+    <span
+      title={`No world record yet: the fastest time doesn't beat the author time (${formatTime(authorTime)})`}
+      className="rounded bg-slate-500/15 px-1.5 py-0.5 text-[10px] font-semibold tracking-wider text-slate-300"
+    >
+      AT UNBEATEN
+    </span>
+  );
 }
 
 export function FlagBadge() {

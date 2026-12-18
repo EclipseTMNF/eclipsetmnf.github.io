@@ -49,10 +49,10 @@ export default async function TrackPage({ params }: { params: Promise<{ uid: str
       </PageTitle>
 
       <div className="mb-6 grid grid-cols-2 gap-4 md:grid-cols-4">
-        <Stat label="World record" value={<span className="font-mono">{formatTime(wr?.time)}</span>} sub={wrHolder ? <PlayerLink id={wrHolder.id} name={wrHolder.name} isMember={wrHolder.isMember} /> : "unclaimed"} />
-        <Stat label="Author time" value={<span className="font-mono">{formatTime(track.authorTime)}</span>} sub={wr && track.authorTime ? (wr.time <= track.authorTime ? "WR beats author time" : `WR is +${formatTime(wr.time - track.authorTime)} off`) : undefined} />
+        <Stat label={track.hasWr || !wr ? "World record" : "Best time (not a WR)"} value={<span className="font-mono">{formatTime(wr?.time)}</span>} sub={wrHolder ? <PlayerLink id={wrHolder.id} name={wrHolder.name} isMember={wrHolder.isMember} /> : "unclaimed"} />
+        <Stat label="Author time" value={<span className="font-mono">{formatTime(track.authorTime)}</span>} sub={wr && track.authorTime ? (track.hasWr ? "WR beats author time" : (wr.time === track.authorTime ? "Best time only ties author time, so no WR yet" : `Best time is +${formatTime(wr.time - track.authorTime)} off, so no WR yet`)) : undefined} />
         <Stat label="Finishers" value={track.entries.length} sub="unique players" />
-        <Stat label="WR set" value={<span className="text-xl">{formatDate(wr?.drivenOn)}</span>} sub={wr && <SourceTag source={wr.source} />} />
+        <Stat label={track.hasWr || !wr ? "WR set" : "Best time set"} value={<span className="text-xl">{formatDate(wr?.drivenOn)}</span>} sub={wr && <SourceTag source={wr.source} />} />
       </div>
 
       <Card title="Leaderboard">

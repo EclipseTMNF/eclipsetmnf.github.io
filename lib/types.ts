@@ -55,6 +55,8 @@ export interface Track {
   name: string;
   number: number | null;
   authorTime: number | null;
+  /** true when the fastest time beats the author time (strictly), i.e. it counts as a world record */
+  hasWr: boolean;
   projects: string[];
   entries: Entry[];
   /** every raw record on the map, including a profile's slower record on the other leaderboard */

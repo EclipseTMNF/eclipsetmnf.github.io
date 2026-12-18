@@ -12,7 +12,9 @@ export default function TracksPage() {
     name: t.name,
     tmxId: t.tmxId,
     finishers: t.entries.length,
-    memberWr: t.entries.some((e) => e.rank === 1 && players.get(e.profileId)?.isMember),
+    authorTime: t.authorTime,
+    hasWr: t.hasWr,
+    memberWr: t.hasWr && t.entries.some((e) => e.rank === 1 && players.get(e.profileId)?.isMember),
     top: t.entries.slice(0, 3).map((e) => {
       const p = players.get(e.profileId)!;
       return { profileId: p.id, name: p.name, isMember: p.isMember, rank: e.rank, time: e.time, source: e.source };
@@ -21,7 +23,7 @@ export default function TracksPage() {
   return (
     <>
       <PageTitle eyebrow="Tracks" title={`All ${tracks.length} tracks`}>
-        Top three on every track, merged across the TMX and Dedimania leaderboards (best time per player).
+        Top three on every track, merged across the TMX and Dedimania leaderboards (best time per player). A track's fastest time only counts as a world record if it beats the author time.
       </PageTitle>
       <TracksTable rows={rows} />
     </>
