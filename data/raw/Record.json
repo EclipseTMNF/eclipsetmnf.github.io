@@ -134,6 +134,13 @@
  },
  {
   "map_uid": "2m1FxhZwMbvyYPRp9J_qxcqntqg",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 15100,
+  "driven_on": "2026-12-17T13:42:49+00:00"
+ },
+ {
+  "map_uid": "2m1FxhZwMbvyYPRp9J_qxcqntqg",
   "player_identity_id": "m0on5t0ne",
   "leaderboard": "DEDIMANIA",
   "time": 15340,
@@ -1631,6 +1638,13 @@
   "driven_on": "2026-03-04T18:26:37+00:00"
  },
  {
+  "map_uid": "FMevkPneFDuRqsN2S4dLfbqQyL5",
+  "player_identity_id": "baked_alaska",
+  "leaderboard": "DEDIMANIA",
+  "time": 18140,
+  "driven_on": "2026-12-17T09:02:18+00:00"
+ },
+ {
   "map_uid": "Fob2P2X4MJ6qdiXH0LdUbPCL9N5",
   "player_identity_id": "11246248",
   "leaderboard": "TMX",
@@ -2520,6 +2534,13 @@
   "driven_on": "2026-05-30T12:22:59+00:00"
  },
  {
+  "map_uid": "McxNRFcX4kxCL8oWsNqvpbwY_w6",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 12670,
+  "driven_on": "2026-12-16T22:21:38+00:00"
+ },
+ {
   "map_uid": "mECqVg1ZwbLE83P6CjJAwCVX6zk",
   "player_identity_id": "11061986",
   "leaderboard": "TMX",
@@ -2954,6 +2975,13 @@
   "driven_on": "2026-07-26T21:40:49+00:00"
  },
  {
+  "map_uid": "p5NmlmvNnqmiOp6LOoRs31uTgv2",
+  "player_identity_id": "baked_alaska",
+  "leaderboard": "DEDIMANIA",
+  "time": 24710,
+  "driven_on": "2026-12-17T21:01:45+00:00"
+ },
+ {
   "map_uid": "paeiRrajSwdT7GpNvRZABcpWSS5",
   "player_identity_id": "11061986",
   "leaderboard": "TMX",
@@ -3235,10 +3263,24 @@
  },
  {
   "map_uid": "QV2NaZTDA5nyqko29kJzgDeh3Ka",
+  "player_identity_id": "9530566",
+  "leaderboard": "TMX",
+  "time": 7740,
+  "driven_on": "2026-12-17T05:58:47+00:00"
+ },
+ {
+  "map_uid": "QV2NaZTDA5nyqko29kJzgDeh3Ka",
   "player_identity_id": "kuhbusenmasseur",
   "leaderboard": "DEDIMANIA",
   "time": 8420,
   "driven_on": "2026-12-05T14:09:10+00:00"
+ },
+ {
+  "map_uid": "QV2NaZTDA5nyqko29kJzgDeh3Ka",
+  "player_identity_id": "mw400x_",
+  "leaderboard": "DEDIMANIA",
+  "time": 7900,
+  "driven_on": "2026-12-16T22:53:58+00:00"
  },
  {
   "map_uid": "QWHBVPe305BrDCKBwZZvhkdeXIk",
@@ -3302,6 +3344,13 @@
   "leaderboard": "TMX",
   "time": 11520,
   "driven_on": "2026-03-19T09:13:04+00:00"
+ },
+ {
+  "map_uid": "rVfaihN_w5a1TrIRbX4bL6es_ak",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 14860,
+  "driven_on": "2026-12-16T22:11:02+00:00"
  },
  {
   "map_uid": "rVfaihN_w5a1TrIRbX4bL6es_ak",
@@ -3657,8 +3706,8 @@
   "map_uid": "UZ2eflVBocBN7q8OGf924dBWoK0",
   "player_identity_id": "mc_maddin",
   "leaderboard": "DEDIMANIA",
-  "time": 13490,
-  "driven_on": "2026-06-18T10:44:42+00:00"
+  "time": 12380,
+  "driven_on": "2026-12-17T14:59:16+00:00"
  },
  {
   "map_uid": "UZ2eflVBocBN7q8OGf924dBWoK0",
