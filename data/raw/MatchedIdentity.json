@@ -296,6 +296,16 @@
  },
  {
   "provider": "TMX",
+  "external_id": "9587095",
+  "profile_id": "352403ba-f040-4989-88be-21e10b37622a"
+ },
+ {
+  "provider": "TMX",
+  "external_id": "9589593",
+  "profile_id": "c50a9220-ba40-4433-9fee-11966ce5680a"
+ },
+ {
+  "provider": "TMX",
   "external_id": "9657332",
   "profile_id": "d6df6b71-1eda-4fc5-a026-e860ec64d4d1"
  },
@@ -733,6 +743,11 @@
   "provider": "DEDIMANIA",
   "external_id": "teefoxhat",
   "profile_id": "1a3d5166-4a31-4797-a8b4-c75caf78cd73"
+ },
+ {
+  "provider": "DEDIMANIA",
+  "external_id": "th0man",
+  "profile_id": "c50a9220-ba40-4433-9fee-11966ce5680a"
  },
  {
   "provider": "DEDIMANIA",

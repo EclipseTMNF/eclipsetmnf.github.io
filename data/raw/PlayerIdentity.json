@@ -355,6 +355,18 @@
  },
  {
   "provider": "TMX",
+  "external_id": "9587095",
+  "username": "wildmagnusdk",
+  "flagged": false
+ },
+ {
+  "provider": "TMX",
+  "external_id": "9589593",
+  "username": "Th0man",
+  "flagged": false
+ },
+ {
+  "provider": "TMX",
   "external_id": "9657332",
   "username": "layer7",
   "flagged": false
@@ -878,6 +890,12 @@
  {
   "provider": "DEDIMANIA",
   "external_id": "teefoxhat",
+  "username": null,
+  "flagged": false
+ },
+ {
+  "provider": "DEDIMANIA",
+  "external_id": "th0man",
   "username": null,
   "flagged": false
  },
