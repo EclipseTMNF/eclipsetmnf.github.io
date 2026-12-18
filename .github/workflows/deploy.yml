@@ -1,9 +1,15 @@
 name: Export data & deploy site
+run-name: ${{ inputs.map_uid && format('Refresh map {0}', inputs.map_uid) || github.event_name == 'schedule' && 'Daily export & deploy' || 'Export & deploy' }}
 
 on:
   schedule:
     - cron: "0 12 * * *" # every day at 12:00 UTC
   workflow_dispatch:
+    inputs:
+      map_uid:
+        description: "Map UID to re-fetch from TMX and Dedimania before exporting (leave empty to only export)"
+        required: false
+        default: ""
   push:
     branches: [main]
 
@@ -12,18 +18,46 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: pages
-  cancel-in-progress: false
-
 jobs:
-  build:
+  # Runs outside the concurrency group so it is never cancelled by a newer run:
+  # refreshes for different maps can overlap, and each one's database write always happens.
+  update-map:
+    if: github.event_name == 'workflow_dispatch' && inputs.map_uid != ''
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Update map leaderboards in Supabase
+        run: python update_single_map.py
+        env:
+          MAP_UID: ${{ inputs.map_uid }} # passed via env, never pasted into the script
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+
+  # Export → build → deploy, one at a time. If a newer run is queued, an older queued one is
+  # replaced; that's fine because the newer export starts after every finished map update.
+  build:
+    needs: update-map
+    if: ${{ !cancelled() && needs.update-map.result != 'failure' }}
+    runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     env:
       SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
       SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }} # branch tip now, not the commit this run was triggered on
 
       - uses: actions/setup-node@v4
         with:
@@ -48,6 +82,7 @@ jobs:
           else
             git add data/meta.json
             git commit -m "Update data snapshot ($(date -u +%Y-%m-%d))"
+            git pull --rebase
             git push
           fi
 
@@ -58,6 +93,8 @@ jobs:
         run: npm run build
         env:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          # Cloudflare Worker URL for the track pages' refresh button (repository variable; button hidden if unset)
+          NEXT_PUBLIC_REFRESH_URL: ${{ vars.REFRESH_URL }}
 
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -66,6 +103,9 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages-deploy
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

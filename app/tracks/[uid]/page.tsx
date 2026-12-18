@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getData } from "@/lib/data";
-import { formatDate, formatGap, formatTime, tmxTrackUrl } from "@/lib/format";
+import { formatDate, formatDateTime, formatGap, formatTime, tmxTrackUrl } from "@/lib/format";
 import { stripFormatting } from "@/lib/tmtext";
+import { RefreshButton } from "@/components/RefreshButton";
 import { TmName } from "@/components/TmName";
 import { Card, FlagBadge, PageTitle, PlayerLink, RankBadge, SourceTag, Stat, td, th } from "@/components/ui";
 
@@ -20,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ uid: stri
 
 export default async function TrackPage({ params }: { params: Promise<{ uid: string }> }) {
   const { uid } = await params;
-  const { trackByUid, tracks, players } = getData();
+  const { trackByUid, tracks, players, exportedAt } = getData();
   const track = trackByUid.get(uid);
   if (!track) notFound();
   const idx = tracks.indexOf(track);
@@ -41,6 +42,10 @@ export default async function TrackPage({ params }: { params: Promise<{ uid: str
           View on TMX ↗
         </a>
         <span className="ml-3 font-mono text-xs text-slate-500">{track.uid}</span>
+        <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
+          <RefreshButton mapUid={track.uid} exportedAt={exportedAt} />
+          <span className="text-xs text-slate-500">Data as of {formatDateTime(exportedAt)}</span>
+        </div>
       </PageTitle>
 
       <div className="mb-6 grid grid-cols-2 gap-4 md:grid-cols-4">

@@ -11,6 +11,9 @@ Supabase ──(scripts/export-data.mjs, daily 12:00 UTC)──► data/raw/*.js
 - `scripts/export-data.mjs` reads every table through Supabase's REST API and writes `data/raw/<Table>.json` plus `data/meta.json`.
 - `lib/data.ts` turns the raw tables into tracks, players and project stats when the site is built. The browser never talks to Supabase.
 - `.github/workflows/deploy.yml` runs every day at 12:00 UTC (and on manual dispatch): export → commit the snapshot if it changed → build → deploy. A push to `main` rebuilds from the committed snapshot without exporting.
+- A manual run with a `map_uid` input first runs `update_single_map.py`, which re-fetches that map's TMX and Dedimania top 10s into Supabase, then exports and deploys. Map updates run straight away; the export/build/deploy part runs one at a time, so a deploy always includes every map update that finished before it started.
+
+  Try it locally without writing anything: `pip install -r requirements.txt`, then `python update_single_map.py <map_uid> --dry-run` (reads `SUPABASE_URL` / `SUPABASE_SECRET_KEY` from `.env`).
 
 ## Rules used
 
@@ -26,6 +29,7 @@ Supabase ──(scripts/export-data.mjs, daily 12:00 UTC)──► data/raw/*.js
    - `SUPABASE_URL`: `https://cguebwbjgyagoerlvkti.supabase.co`
    - `SUPABASE_SERVICE_ROLE_KEY`: a secret key (`sb_secret_…`) or the legacy `service_role` key from Supabase → Project Settings → API Keys. You need one of these because every table has RLS enabled and no public read policies.
 4. **Actions → "Export data & deploy site" → Run workflow** to do the first export and deploy.
+5. Optional: the **Refresh leaderboard** button on track pages. Deploy `cloudflare/refresh-worker.js` as a Cloudflare Worker (the variables it needs are listed at the top of the file). Then add its URL as the repository **variable** `REFRESH_URL` (Settings → Secrets and variables → Actions → Variables). The button only appears in builds where `REFRESH_URL` is set.
 
 ## Local development
 
