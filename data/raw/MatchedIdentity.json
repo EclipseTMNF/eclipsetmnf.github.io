@@ -646,6 +646,11 @@
  },
  {
   "provider": "DEDIMANIA",
+  "external_id": "paolobalarao",
+  "profile_id": "e2170a93-21fb-43b9-84a4-c26d8b045e73"
+ },
+ {
+  "provider": "DEDIMANIA",
   "external_id": "pointedbowll",
   "profile_id": "3f2a6958-f19c-4a6a-9ae3-077f006f5a9a"
  },
