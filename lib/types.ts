@@ -18,6 +18,7 @@ export interface RawMap {
   tmx_author_id: number[] | null;
   author_time: number | null;
   author_login: string | null;
+  last_updated: string | null;
 }
 export interface RawProjectMap { map_uid: string; project_slug: string }
 export interface RawProfile {
@@ -55,6 +56,8 @@ export interface Track {
   name: string;
   number: number | null;
   authorTime: number | null;
+  /** when this map's leaderboards were last fetched from TMX/Dedimania (Map.last_updated) */
+  lastUpdated: string | null;
   /** true when the fastest time beats the author time (strictly), i.e. it counts as a world record */
   hasWr: boolean;
   projects: string[];

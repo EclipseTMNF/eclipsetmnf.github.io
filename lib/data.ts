@@ -106,6 +106,7 @@ function load() {
       name,
       number: trackNumber(name),
       authorTime: m.author_time,
+      lastUpdated: m.last_updated,
       // a #1 time only counts as a WR if it beats the author time (a tie doesn't count)
       hasWr: entries.length > 0 && (m.author_time == null || entries[0].time < m.author_time),
       projects: projectsOfMap.get(m.uid) ?? [],

@@ -44,7 +44,7 @@ export default async function TrackPage({ params }: { params: Promise<{ uid: str
         <span className="ml-3 font-mono text-xs text-slate-500">{track.uid}</span>
         <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
           <RefreshButton mapUid={track.uid} exportedAt={exportedAt} />
-          <span className="text-xs text-slate-500">Data as of {formatDateTime(exportedAt)}</span>
+          <span className="text-xs text-slate-500">{track.lastUpdated ? `Last updated ${formatDateTime(track.lastUpdated)}` : "Not updated yet"}</span>
         </div>
       </PageTitle>
 
