@@ -211,6 +211,11 @@
  },
  {
   "provider": "TMX",
+  "external_id": "8797722",
+  "profile_id": "1273e3b2-45ae-4613-bf05-0bdf80b02abe"
+ },
+ {
+  "provider": "TMX",
   "external_id": "8798580",
   "profile_id": "2c323b54-3419-4fbe-ae34-2168d6ea4bc9"
  },
@@ -393,6 +398,11 @@
   "provider": "DEDIMANIA",
   "external_id": "boobytrap_nor",
   "profile_id": "86179947-94fe-4cff-8c6d-9ede4b8f544e"
+ },
+ {
+  "provider": "DEDIMANIA",
+  "external_id": "ca1ebyt",
+  "profile_id": "1273e3b2-45ae-4613-bf05-0bdf80b02abe"
  },
  {
   "provider": "DEDIMANIA",
@@ -753,6 +763,11 @@
   "provider": "DEDIMANIA",
   "external_id": "sulutionx52",
   "profile_id": "e669b8cc-23ac-4573-a5ac-b4bd130bbb92"
+ },
+ {
+  "provider": "DEDIMANIA",
+  "external_id": "switch_blade",
+  "profile_id": "aa867580-9ab2-44da-8f5c-7cd2b5fa023a"
  },
  {
   "provider": "DEDIMANIA",
