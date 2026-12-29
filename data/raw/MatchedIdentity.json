@@ -661,6 +661,11 @@
  },
  {
   "provider": "DEDIMANIA",
+  "external_id": "nhxxx",
+  "profile_id": "6e9c378c-ba29-4a0f-b08c-56155d7a8b59"
+ },
+ {
+  "provider": "DEDIMANIA",
   "external_id": "nico247v",
   "profile_id": "4d95d77d-eab5-4c81-b5af-7a2c443f2919"
  },
