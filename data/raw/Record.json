@@ -3536,6 +3536,13 @@
  },
  {
   "map_uid": "k4xadIbYdUcDiXxwExafulIcuUl",
+  "player_identity_id": "9530566",
+  "leaderboard": "TMX",
+  "time": 30940,
+  "driven_on": "2026-12-29T08:09:46+00:00"
+ },
+ {
+  "map_uid": "k4xadIbYdUcDiXxwExafulIcuUl",
   "player_identity_id": "9968110",
   "leaderboard": "TMX",
   "time": 31100,
@@ -6893,6 +6900,20 @@
   "leaderboard": "TMX",
   "time": 19520,
   "driven_on": "2026-12-25T06:20:38+00:00"
+ },
+ {
+  "map_uid": "ZmbSRLxWyoGPKk_H5ns6wHoUt14",
+  "player_identity_id": "eltev_x",
+  "leaderboard": "DEDIMANIA",
+  "time": 17960,
+  "driven_on": "2026-12-28T21:40:37+00:00"
+ },
+ {
+  "map_uid": "ZmbSRLxWyoGPKk_H5ns6wHoUt14",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 17000,
+  "driven_on": "2026-12-28T21:40:37+00:00"
  },
  {
   "map_uid": "zsCpEhVoiqf2euYu1hltfnTpiMi",
