@@ -99,6 +99,13 @@
  },
  {
   "map_uid": "0sdnW5FtiFAsV3wr4r9FpdQqx25",
+  "player_identity_id": "baked_alaska",
+  "leaderboard": "DEDIMANIA",
+  "time": 7840,
+  "driven_on": "2026-12-30T02:55:05+00:00"
+ },
+ {
+  "map_uid": "0sdnW5FtiFAsV3wr4r9FpdQqx25",
   "player_identity_id": "exix77",
   "leaderboard": "DEDIMANIA",
   "time": 18240,
@@ -115,8 +122,8 @@
   "map_uid": "0sdnW5FtiFAsV3wr4r9FpdQqx25",
   "player_identity_id": "paolobalarao",
   "leaderboard": "DEDIMANIA",
-  "time": 16900,
-  "driven_on": "2026-12-25T00:20:47+00:00"
+  "time": 7790,
+  "driven_on": "2026-12-30T02:55:05+00:00"
  },
  {
   "map_uid": "0sdnW5FtiFAsV3wr4r9FpdQqx25",
@@ -155,17 +162,17 @@
  },
  {
   "map_uid": "1g8BVpHRf82KwcbnDpD_jV2C9Ob",
-  "player_identity_id": "9473142",
-  "leaderboard": "TMX",
-  "time": 20590,
-  "driven_on": "2026-12-04T00:38:16+00:00"
- },
- {
-  "map_uid": "1g8BVpHRf82KwcbnDpD_jV2C9Ob",
   "player_identity_id": "baked_alaska",
   "leaderboard": "DEDIMANIA",
   "time": 17530,
   "driven_on": "2026-12-23T07:49:42+00:00"
+ },
+ {
+  "map_uid": "1g8BVpHRf82KwcbnDpD_jV2C9Ob",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 19230,
+  "driven_on": "2026-12-29T23:08:44+00:00"
  },
  {
   "map_uid": "1g8BVpHRf82KwcbnDpD_jV2C9Ob",
@@ -229,6 +236,20 @@
   "leaderboard": "TMX",
   "time": 16600,
   "driven_on": "2026-12-25T06:18:13+00:00"
+ },
+ {
+  "map_uid": "214RTLZsD10E3ffsOLBlZFMT9dl",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 13500,
+  "driven_on": "2026-12-29T18:09:16+00:00"
+ },
+ {
+  "map_uid": "214RTLZsD10E3ffsOLBlZFMT9dl",
+  "player_identity_id": "paolobalarao",
+  "leaderboard": "DEDIMANIA",
+  "time": 18540,
+  "driven_on": "2026-12-30T01:03:06+00:00"
  },
  {
   "map_uid": "2aRC_Gb9txLdLmuVZ1Hg_6VhOM2",
@@ -642,6 +663,20 @@
   "leaderboard": "TMX",
   "time": 16680,
   "driven_on": "2026-10-01T11:04:06+00:00"
+ },
+ {
+  "map_uid": "4GatkYfpmghMJVT1Kc700VuJum8",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 15790,
+  "driven_on": "2026-12-29T19:42:28+00:00"
+ },
+ {
+  "map_uid": "4GatkYfpmghMJVT1Kc700VuJum8",
+  "player_identity_id": "paolobalarao",
+  "leaderboard": "DEDIMANIA",
+  "time": 26170,
+  "driven_on": "2026-12-30T15:21:19+00:00"
  },
  {
   "map_uid": "4MqQqBXVW9pTplX3fklfcsVmWpl",
@@ -1564,8 +1599,8 @@
   "map_uid": "AnUcqUzCLOS010Hf24S9OzEXzOf",
   "player_identity_id": "9530566",
   "leaderboard": "TMX",
-  "time": 5940,
-  "driven_on": "2026-12-27T22:32:11+00:00"
+  "time": 5920,
+  "driven_on": "2026-12-29T22:26:34+00:00"
  },
  {
   "map_uid": "AoW6zR04w2l_7UgM1VysHT7HZCj",
@@ -3202,8 +3237,8 @@
   "map_uid": "HZdVcsJzgmkBdQ6EnQ98eOU7mEk",
   "player_identity_id": "2234690",
   "leaderboard": "TMX",
-  "time": 20610,
-  "driven_on": "2025-08-09T03:53:36+00:00"
+  "time": 16270,
+  "driven_on": "2026-12-30T01:57:17+00:00"
  },
  {
   "map_uid": "HZdVcsJzgmkBdQ6EnQ98eOU7mEk",
@@ -3577,6 +3612,27 @@
   "driven_on": "2026-08-07T12:57:14+00:00"
  },
  {
+  "map_uid": "k4xadIbYdUcDiXxwExafulIcuUl",
+  "player_identity_id": "eltev_x",
+  "leaderboard": "DEDIMANIA",
+  "time": 32970,
+  "driven_on": "2026-12-29T16:43:49+00:00"
+ },
+ {
+  "map_uid": "k4xadIbYdUcDiXxwExafulIcuUl",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 31560,
+  "driven_on": "2026-12-29T16:43:49+00:00"
+ },
+ {
+  "map_uid": "k4xadIbYdUcDiXxwExafulIcuUl",
+  "player_identity_id": "paolobalarao",
+  "leaderboard": "DEDIMANIA",
+  "time": 32710,
+  "driven_on": "2026-12-29T16:43:49+00:00"
+ },
+ {
   "map_uid": "k71ChLmhbHGr9E9obFy8azm9OD8",
   "player_identity_id": "11338835",
   "leaderboard": "TMX",
@@ -3596,6 +3652,13 @@
   "leaderboard": "DEDIMANIA",
   "time": 10490,
   "driven_on": "2026-09-18T12:33:38+00:00"
+ },
+ {
+  "map_uid": "k71ChLmhbHGr9E9obFy8azm9OD8",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 10250,
+  "driven_on": "2026-12-29T22:46:56+00:00"
  },
  {
   "map_uid": "kBFIxCeRTyJ4gdOGQ_pL2sPRhFa",
@@ -3652,6 +3715,13 @@
   "leaderboard": "TMX",
   "time": 87920,
   "driven_on": "2026-07-26T16:54:23+00:00"
+ },
+ {
+  "map_uid": "KLWcv0IYg7t4hBjDvRIJkn6D9lf",
+  "player_identity_id": "11598581",
+  "leaderboard": "TMX",
+  "time": 16930,
+  "driven_on": "2026-12-30T17:00:24+00:00"
  },
  {
   "map_uid": "KLWcv0IYg7t4hBjDvRIJkn6D9lf",
@@ -3713,22 +3783,15 @@
   "map_uid": "kqyQj5gy4BpGMWHMdR_8QxCYyPj",
   "player_identity_id": "baked_alaska",
   "leaderboard": "DEDIMANIA",
-  "time": 11900,
-  "driven_on": "2026-12-28T04:55:16+00:00"
+  "time": 11690,
+  "driven_on": "2026-12-30T02:39:19+00:00"
  },
  {
   "map_uid": "kqyQj5gy4BpGMWHMdR_8QxCYyPj",
-  "player_identity_id": "exix77",
+  "player_identity_id": "destroyer6966696",
   "leaderboard": "DEDIMANIA",
-  "time": 14530,
-  "driven_on": "2026-12-26T21:31:44+00:00"
- },
- {
-  "map_uid": "kqyQj5gy4BpGMWHMdR_8QxCYyPj",
-  "player_identity_id": "kuhbusenmasseur",
-  "leaderboard": "DEDIMANIA",
-  "time": 14440,
-  "driven_on": "2025-08-10T08:17:25+00:00"
+  "time": 12160,
+  "driven_on": "2026-12-30T03:33:08+00:00"
  },
  {
   "map_uid": "kqyQj5gy4BpGMWHMdR_8QxCYyPj",
@@ -3753,10 +3816,24 @@
  },
  {
   "map_uid": "kqyQj5gy4BpGMWHMdR_8QxCYyPj",
-  "player_identity_id": "rizzorplays",
+  "player_identity_id": "pedrokazz",
   "leaderboard": "DEDIMANIA",
-  "time": 12540,
-  "driven_on": "2025-09-23T12:50:39+00:00"
+  "time": 11790,
+  "driven_on": "2026-12-30T19:32:14+00:00"
+ },
+ {
+  "map_uid": "kqyQj5gy4BpGMWHMdR_8QxCYyPj",
+  "player_identity_id": "switch_blade",
+  "leaderboard": "DEDIMANIA",
+  "time": 12170,
+  "driven_on": "2026-12-30T03:33:08+00:00"
+ },
+ {
+  "map_uid": "kqyQj5gy4BpGMWHMdR_8QxCYyPj",
+  "player_identity_id": "vlasman2004",
+  "leaderboard": "DEDIMANIA",
+  "time": 12490,
+  "driven_on": "2026-12-30T03:33:08+00:00"
  },
  {
   "map_uid": "l76kTkWBuUBIvuhz155EndHSvla",
@@ -4872,6 +4949,13 @@
   "driven_on": "2026-12-26T01:55:46+00:00"
  },
  {
+  "map_uid": "P5NgRqWALoosce8yV5RpbmoTjak",
+  "player_identity_id": "paolobalarao",
+  "leaderboard": "DEDIMANIA",
+  "time": 13090,
+  "driven_on": "2026-12-30T00:52:50+00:00"
+ },
+ {
   "map_uid": "p5NmlmvNnqmiOp6LOoRs31uTgv2",
   "player_identity_id": "11061986",
   "leaderboard": "TMX",
@@ -4982,6 +5066,13 @@
   "leaderboard": "TMX",
   "time": 16430,
   "driven_on": "2026-12-27T22:22:55+00:00"
+ },
+ {
+  "map_uid": "PGNtWQ3KmE7nDfpLCtiQri76XB",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 15110,
+  "driven_on": "2026-12-29T22:08:26+00:00"
  },
  {
   "map_uid": "phg9C_EyzS1x9DFQZFFhc6k5rgi",
@@ -5894,6 +5985,20 @@
   "driven_on": "2026-08-20T19:48:39+00:00"
  },
  {
+  "map_uid": "TQJqz1q0PRox8S5cMp7P5t3pGFe",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 10550,
+  "driven_on": "2026-12-29T21:43:37+00:00"
+ },
+ {
+  "map_uid": "TQJqz1q0PRox8S5cMp7P5t3pGFe",
+  "player_identity_id": "paolobalarao",
+  "leaderboard": "DEDIMANIA",
+  "time": 12030,
+  "driven_on": "2026-12-29T21:43:37+00:00"
+ },
+ {
   "map_uid": "tVxmcdt4DpYuNBHrAGbu0DdLDV0",
   "player_identity_id": "11061986",
   "leaderboard": "TMX",
@@ -6067,6 +6172,13 @@
   "leaderboard": "DEDIMANIA",
   "time": 18750,
   "driven_on": "2025-09-26T07:56:14+00:00"
+ },
+ {
+  "map_uid": "uFVnWQEOLBkkZp2Qvjyfg2LJH8a",
+  "player_identity_id": "m0on5t0ne",
+  "leaderboard": "DEDIMANIA",
+  "time": 21730,
+  "driven_on": "2026-12-30T12:51:03+00:00"
  },
  {
   "map_uid": "uFVnWQEOLBkkZp2Qvjyfg2LJH8a",
@@ -6524,6 +6636,20 @@
   "driven_on": "2026-12-25T01:27:42+00:00"
  },
  {
+  "map_uid": "wNzBV9BaiS6nUj6UJcHYwaGfU5b",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 24650,
+  "driven_on": "2026-12-29T20:00:33+00:00"
+ },
+ {
+  "map_uid": "wNzBV9BaiS6nUj6UJcHYwaGfU5b",
+  "player_identity_id": "paolobalarao",
+  "leaderboard": "DEDIMANIA",
+  "time": 24100,
+  "driven_on": "2026-12-30T15:29:58+00:00"
+ },
+ {
   "map_uid": "WqWRLjNzwY65cRm_8pM7aeyV_4a",
   "player_identity_id": "8798580",
   "leaderboard": "TMX",
@@ -6783,6 +6909,13 @@
   "driven_on": "2026-10-07T15:36:28+00:00"
  },
  {
+  "map_uid": "xno9F0TEbenCl_ruT3IYcnOUVy1",
+  "player_identity_id": "paolobalarao",
+  "leaderboard": "DEDIMANIA",
+  "time": 19830,
+  "driven_on": "2026-12-30T01:25:09+00:00"
+ },
+ {
   "map_uid": "xrKrlEco_vJFZSSS9tKEGK2Fdo4",
   "player_identity_id": "10681814",
   "leaderboard": "TMX",
@@ -6802,6 +6935,20 @@
   "leaderboard": "TMX",
   "time": 19200,
   "driven_on": "2026-12-18T00:51:33+00:00"
+ },
+ {
+  "map_uid": "xrKrlEco_vJFZSSS9tKEGK2Fdo4",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 18360,
+  "driven_on": "2026-12-29T19:17:09+00:00"
+ },
+ {
+  "map_uid": "xrKrlEco_vJFZSSS9tKEGK2Fdo4",
+  "player_identity_id": "paolobalarao",
+  "leaderboard": "DEDIMANIA",
+  "time": 22220,
+  "driven_on": "2026-12-30T15:00:14+00:00"
  },
  {
   "map_uid": "YNiytCAdmbN6idlxxHtFHg_elY6",
@@ -6905,8 +7052,8 @@
   "map_uid": "ys8Bpb72CNaDXr9nOGJ_mec6by5",
   "player_identity_id": "baked_alaska",
   "leaderboard": "DEDIMANIA",
-  "time": 8120,
-  "driven_on": "2026-12-22T23:25:58+00:00"
+  "time": 7560,
+  "driven_on": "2026-12-30T06:55:42+00:00"
  },
  {
   "map_uid": "ys8Bpb72CNaDXr9nOGJ_mec6by5",
@@ -6977,6 +7124,13 @@
   "leaderboard": "TMX",
   "time": 28680,
   "driven_on": "2026-08-09T15:23:25+00:00"
+ },
+ {
+  "map_uid": "zHrRDuapdmVaD0b3Eu37jNrdUSl",
+  "player_identity_id": "9473142",
+  "leaderboard": "TMX",
+  "time": 25060,
+  "driven_on": "2026-12-29T18:43:19+00:00"
  },
  {
   "map_uid": "ZmbSRLxWyoGPKk_H5ns6wHoUt14",
