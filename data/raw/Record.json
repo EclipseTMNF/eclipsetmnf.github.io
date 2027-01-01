@@ -190,10 +190,24 @@
  },
  {
   "map_uid": "1g8BVpHRf82KwcbnDpD_jV2C9Ob",
+  "player_identity_id": "paolobalarao",
+  "leaderboard": "DEDIMANIA",
+  "time": 20340,
+  "driven_on": "2026-12-30T21:08:58+00:00"
+ },
+ {
+  "map_uid": "1g8BVpHRf82KwcbnDpD_jV2C9Ob",
   "player_identity_id": "stormou",
   "leaderboard": "DEDIMANIA",
   "time": 17140,
   "driven_on": "2026-11-11T10:12:15+00:00"
+ },
+ {
+  "map_uid": "1g8BVpHRf82KwcbnDpD_jV2C9Ob",
+  "player_identity_id": "yonghumin",
+  "leaderboard": "DEDIMANIA",
+  "time": 18640,
+  "driven_on": "2026-12-31T05:19:27+00:00"
  },
  {
   "map_uid": "1nEH6H9gf43Zd9L_EGH28t74aDi",
@@ -1597,6 +1611,13 @@
  },
  {
   "map_uid": "AnUcqUzCLOS010Hf24S9OzEXzOf",
+  "player_identity_id": "9473142",
+  "leaderboard": "TMX",
+  "time": 6050,
+  "driven_on": "2026-12-30T18:28:36+00:00"
+ },
+ {
+  "map_uid": "AnUcqUzCLOS010Hf24S9OzEXzOf",
   "player_identity_id": "9530566",
   "leaderboard": "TMX",
   "time": 5920,
@@ -1865,8 +1886,8 @@
   "map_uid": "bmz7WzLPOBoEMye3HKzJdsm9JDa",
   "player_identity_id": "9473142",
   "leaderboard": "TMX",
-  "time": 30990,
-  "driven_on": "2026-12-04T00:50:49+00:00"
+  "time": 30520,
+  "driven_on": "2026-12-31T00:12:55+00:00"
  },
  {
   "map_uid": "bmz7WzLPOBoEMye3HKzJdsm9JDa",
@@ -1881,6 +1902,27 @@
   "leaderboard": "DEDIMANIA",
   "time": 31490,
   "driven_on": "2026-12-23T03:25:07+00:00"
+ },
+ {
+  "map_uid": "bmz7WzLPOBoEMye3HKzJdsm9JDa",
+  "player_identity_id": "kares891_",
+  "leaderboard": "DEDIMANIA",
+  "time": 30620,
+  "driven_on": "2026-12-31T00:21:02+00:00"
+ },
+ {
+  "map_uid": "bmz7WzLPOBoEMye3HKzJdsm9JDa",
+  "player_identity_id": "sauuceyhunt",
+  "leaderboard": "DEDIMANIA",
+  "time": 30400,
+  "driven_on": "2026-12-31T00:21:02+00:00"
+ },
+ {
+  "map_uid": "bmz7WzLPOBoEMye3HKzJdsm9JDa",
+  "player_identity_id": "zephrae",
+  "leaderboard": "DEDIMANIA",
+  "time": 31100,
+  "driven_on": "2026-12-31T00:21:02+00:00"
  },
  {
   "map_uid": "C_xnHDFI7pd48bqZfUlW1RuIX20",
@@ -3668,6 +3710,13 @@
   "driven_on": "2026-12-29T22:46:56+00:00"
  },
  {
+  "map_uid": "k71ChLmhbHGr9E9obFy8azm9OD8",
+  "player_identity_id": "paolobalarao",
+  "leaderboard": "DEDIMANIA",
+  "time": 10380,
+  "driven_on": "2026-12-30T20:56:22+00:00"
+ },
+ {
   "map_uid": "kBFIxCeRTyJ4gdOGQ_pL2sPRhFa",
   "player_identity_id": "11061986",
   "leaderboard": "TMX",
@@ -4957,6 +5006,13 @@
  },
  {
   "map_uid": "P5NgRqWALoosce8yV5RpbmoTjak",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 14450,
+  "driven_on": "2026-12-31T14:40:56+00:00"
+ },
+ {
+  "map_uid": "P5NgRqWALoosce8yV5RpbmoTjak",
   "player_identity_id": "paolobalarao",
   "leaderboard": "DEDIMANIA",
   "time": 13090,
@@ -5829,6 +5885,13 @@
   "leaderboard": "DEDIMANIA",
   "time": 24390,
   "driven_on": "2026-12-23T03:08:02+00:00"
+ },
+ {
+  "map_uid": "siEleoAM4SktuS7m0L9jYTlG_z0",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 25850,
+  "driven_on": "2026-12-30T23:50:31+00:00"
  },
  {
   "map_uid": "StdJAEVblrow9JCPL6NqH_T8cM7",
@@ -6952,6 +7015,13 @@
  },
  {
   "map_uid": "xno9F0TEbenCl_ruT3IYcnOUVy1",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 29120,
+  "driven_on": "2026-12-31T15:42:41+00:00"
+ },
+ {
+  "map_uid": "xno9F0TEbenCl_ruT3IYcnOUVy1",
   "player_identity_id": "paolobalarao",
   "leaderboard": "DEDIMANIA",
   "time": 19830,
@@ -6998,6 +7068,13 @@
   "leaderboard": "TMX",
   "time": 46560,
   "driven_on": "2026-11-08T17:32:07+00:00"
+ },
+ {
+  "map_uid": "YNiytCAdmbN6idlxxHtFHg_elY6",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 9750,
+  "driven_on": "2026-12-30T23:24:40+00:00"
  },
  {
   "map_uid": "Ypz3fPr78lWkkcIpT4Extnhf500",
@@ -7292,6 +7369,13 @@
   "leaderboard": "TMX",
   "time": 9250,
   "driven_on": "2025-06-30T14:27:38+00:00"
+ },
+ {
+  "map_uid": "ZtKN7kZCEXSlqOd5TwccScFCaO8",
+  "player_identity_id": "baked_alaska",
+  "leaderboard": "DEDIMANIA",
+  "time": 10920,
+  "driven_on": "2026-12-31T08:24:06+00:00"
  },
  {
   "map_uid": "ZtKN7kZCEXSlqOd5TwccScFCaO8",
