@@ -2492,6 +2492,20 @@
   "driven_on": "2026-11-26T18:23:48+00:00"
  },
  {
+  "map_uid": "Ekkee_CyHs6dyQu9RazbYOYhZ8d",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 46370,
+  "driven_on": "2026-12-31T19:33:45+00:00"
+ },
+ {
+  "map_uid": "Ekkee_CyHs6dyQu9RazbYOYhZ8d",
+  "player_identity_id": "sauuceyhunt",
+  "leaderboard": "DEDIMANIA",
+  "time": 26880,
+  "driven_on": "2026-12-31T19:33:45+00:00"
+ },
+ {
   "map_uid": "EKrWBlOt4GQAba3uNIjc4lpAUo8",
   "player_identity_id": "9473142",
   "leaderboard": "TMX",
@@ -2651,6 +2665,13 @@
   "leaderboard": "TMX",
   "time": 21030,
   "driven_on": "2026-09-25T21:51:16+00:00"
+ },
+ {
+  "map_uid": "EOhccRnnF6SFPUPjh2cyCc8VANk",
+  "player_identity_id": "baked_alaska",
+  "leaderboard": "DEDIMANIA",
+  "time": 15210,
+  "driven_on": "2027-01-01T10:44:15+00:00"
  },
  {
   "map_uid": "EOhccRnnF6SFPUPjh2cyCc8VANk",
@@ -3262,6 +3283,13 @@
   "driven_on": "2026-12-21T23:13:14+00:00"
  },
  {
+  "map_uid": "HTWkmAM2a34EaB8LpDD5SEMM9Uf",
+  "player_identity_id": "paolobalarao",
+  "leaderboard": "DEDIMANIA",
+  "time": 21430,
+  "driven_on": "2027-01-01T00:37:00+00:00"
+ },
+ {
   "map_uid": "Hyj6Q942L4kvZTcIRDNDVMMQh46",
   "player_identity_id": "11061986",
   "leaderboard": "TMX",
@@ -3634,10 +3662,24 @@
  },
  {
   "map_uid": "jvv3pEE316MPDvL3T8_ctyQ9Sra",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 17410,
+  "driven_on": "2026-12-31T18:57:00+00:00"
+ },
+ {
+  "map_uid": "jvv3pEE316MPDvL3T8_ctyQ9Sra",
   "player_identity_id": "jfnoahtm",
   "leaderboard": "DEDIMANIA",
   "time": 17780,
   "driven_on": "2026-12-23T04:25:40+00:00"
+ },
+ {
+  "map_uid": "jvv3pEE316MPDvL3T8_ctyQ9Sra",
+  "player_identity_id": "sauuceyhunt",
+  "leaderboard": "DEDIMANIA",
+  "time": 17350,
+  "driven_on": "2026-12-31T18:57:00+00:00"
  },
  {
   "map_uid": "jvv3pEE316MPDvL3T8_ctyQ9Sra",
@@ -6532,6 +6574,13 @@
  },
  {
   "map_uid": "VdAGSkjHhUAuCkIpmtwtLiHmG51",
+  "player_identity_id": "baked_alaska",
+  "leaderboard": "DEDIMANIA",
+  "time": 9620,
+  "driven_on": "2027-01-01T06:43:59+00:00"
+ },
+ {
+  "map_uid": "VdAGSkjHhUAuCkIpmtwtLiHmG51",
   "player_identity_id": "exix77",
   "leaderboard": "DEDIMANIA",
   "time": 9540,
@@ -6595,6 +6644,13 @@
  },
  {
   "map_uid": "vE64T62Zw6_aCyjE6fa2tqztBRi",
+  "player_identity_id": "exix77",
+  "leaderboard": "DEDIMANIA",
+  "time": 61510,
+  "driven_on": "2027-01-01T22:08:03+00:00"
+ },
+ {
+  "map_uid": "vE64T62Zw6_aCyjE6fa2tqztBRi",
   "player_identity_id": "niktagrdmere",
   "leaderboard": "DEDIMANIA",
   "time": 50280,
@@ -6646,8 +6702,8 @@
   "map_uid": "w8V99q2MA4gkdi8afGkftXxWUul",
   "player_identity_id": "exix77",
   "leaderboard": "DEDIMANIA",
-  "time": 18040,
-  "driven_on": "2026-12-30T23:19:12+00:00"
+  "time": 18010,
+  "driven_on": "2026-12-31T17:49:41+00:00"
  },
  {
   "map_uid": "WAZNuF7wHWy2zdaq9a20UuHt1Ii",
